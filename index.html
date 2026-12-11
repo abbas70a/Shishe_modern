@@ -4,958 +4,181 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <title>شیشه سکوریت مدرن | عباس خیرآبادی</title>
-
-<meta name="description" content="اجرای تخصصی شیشه سکوریت، لمینت، شیشه خم، درب و پارتیشن شیشه‌ای، تعمیر و رگلاژ سکوریت و خدمات UPVC در پاکدشت، ورامین و تهران.">
-
-<meta name="theme-color" content="#1264ad">
-
+<meta name="description" content="طراحی و اجرای تخصصی شیشه سکوریت، لمینت، شیشه خم، نمای شیشه‌ای، درب و پارتیشن شیشه‌ای و خدمات UPVC در پاکدشت، ورامین و تهران.">
+<meta name="theme-color" content="#101d2b">
 <link rel="canonical" href="https://abbas70a.github.io/Shishe_modern/">
-
 <style>
-* {
-  box-sizing: border-box;
+:root{--ink:#101d2b;--navy:#14283d;--blue:#8ebbd5;--pale:#eaf1f5;--muted:#a9b8c5;--white:#f7f9fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#f7f9fa;color:#172838;font-family:Tahoma,Arial,sans-serif;line-height:2}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,91%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(13,27,41,.96);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff20}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{color:#fff;font-size:19px;font-weight:bold}
+.logo span{display:block;color:#9bbbd0;font-size:10px;letter-spacing:2px;line-height:1.5;font-weight:normal}
+nav{display:flex;gap:23px;align-items:center;color:#d4e0e8;font-size:12px}
+nav a:hover{color:#9ed4f1}
+.nav-cta{border:1px solid #8ebbd5;color:#dff3ff;padding:7px 17px;font-size:12px}
+.hero{min-height:630px;position:relative;display:flex;align-items:center;color:#fff;overflow:hidden;background:#101d2b}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,20,31,.94),rgba(9,20,31,.74) 48%,rgba(9,20,31,.16)),url('project2.jpg') center/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101d2b,transparent 34%);pointer-events:none}
+.hero-inner{position:relative;z-index:1;padding:100px 0 125px;max-width:720px}
+.eyebrow{display:flex;align-items:center;gap:12px;color:#a8cfe4;font-size:12px;letter-spacing:1px}
+.eyebrow:before{content:"";width:38px;height:1px;background:#a8cfe4}
+.hero h1{font-size:clamp(34px,5.3vw,64px);line-height:1.55;margin:22px 0 16px;font-weight:700;letter-spacing:-1.5px}
+.hero h1 span{color:#a7d2e9}
+.hero p{max-width:590px;color:#d2dce4;font-size:15px;line-height:2.5;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 24px;border:1px solid #a8cfe4;background:#a8cfe4;color:#102235;font-weight:bold;font-size:13px;transition:.25s}
+.btn:hover{background:#fff;border-color:#fff}
+.btn-outline{background:transparent;color:#fff;border-color:#ffffff80}
+.hero-note{position:absolute;z-index:2;bottom:32px;left:4.5%;color:#d7e3eb;font-size:10px;letter-spacing:2px}
+.section{padding:90px 0}
+.section-dark{background:#101d2b;color:#fff}
+.section-soft{background:#edf2f5}
+.kicker{font-size:11px;color:#5283a1;letter-spacing:1.5px;margin-bottom:8px}
+.section-dark .kicker{color:#9fc6dc}
+.section-title{font-size:clamp(25px,3vw,38px);line-height:1.7;margin:0 0 13px;color:#14283d}
+.section-dark .section-title{color:#fff}
+.section-lead{max-width:680px;color:#6b7b88;font-size:14px;line-height:2.4;margin:0}
+.section-dark .section-lead{color:#b7c5cf}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:65px;align-items:center}
+.intro-image{position:relative;min-height:390px}
+.intro-image img{width:100%;height:390px;object-fit:cover;display:block}
+.image-caption{position:absolute;bottom:-18px;right:-18px;background:#a8cfe4;color:#12283b;padding:15px 23px;font-size:12px;font-weight:bold}
+.intro-copy p{color:#647584;font-size:14px;line-height:2.6}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:27px;border-top:1px solid #d5dfe5;padding-top:20px}
+.stat strong{display:block;color:#1b405b;font-size:18px}
+.stat span{font-size:11px;color:#788995}
+.service-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:36px}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#34495a;border:1px solid #34495a}
+.service{background:#14283d;padding:28px 25px;min-height:190px;transition:.25s}
+.service:hover{background:#1b3851}
+.service-no{color:#8ebbd5;font-size:11px;letter-spacing:2px}
+.service h3{font-size:17px;color:#fff;margin:15px 0 7px}
+.service p{font-size:12px;color:#b5c3ce;line-height:2.2;margin:0}
+.glass-band{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.glass-band h3{font-size:23px;color:#18344c;margin:0 0 12px}
+.glass-band p{color:#667987;font-size:13px;line-height:2.5}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin-top:20px}
+.uses div{font-size:12px;color:#38556c;border-bottom:1px solid #d7e1e7;padding:8px 0}
+.uses div:before{content:"—";color:#5283a1;margin-left:9px}
+.note{border-right:3px solid #78a9c7;background:#e1ebf1;padding:15px 18px;font-size:12px;color:#526b7d;margin-top:20px}
+.gallery-head{text-align:center;margin-bottom:35px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.work{position:relative;overflow:hidden;background:#152a3e;margin:0}
+.work img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .5s;filter:saturate(.82)}
+.work:hover img{transform:scale(1.045)}
+.work figcaption{position:absolute;right:0;left:0;bottom:0;padding:30px 17px 13px;color:#fff;font-size:12px;background:linear-gradient(transparent,rgba(5,15,24,.85))}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+.about-grid img{width:100%;height:390px;object-fit:cover}
+.about-copy p{color:#687986;font-size:13px;line-height:2.6}
+.area-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.area-row span{border:1px solid #b9cbd6;padding:7px 18px;color:#294a63;font-size:12px}
+.contact-panel{background:#14283d;color:#fff;padding:55px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.contact-panel h2{font-size:27px;margin:0 0 8px}
+.contact-panel p{color:#b8c6d0;font-size:13px;margin:0}
+footer{background:#0b1722;color:#b7c5cf;padding:28px 0;font-size:11px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.mobile-call{display:none}
+@media(max-width:800px){
+.nav{padding:12px 0;flex-wrap:wrap}
+.nav nav{order:3;width:100%;overflow-x:auto;justify-content:flex-start;padding:7px 0 12px;gap:19px;white-space:nowrap}
+.hero{min-height:590px}
+.hero-inner{padding:85px 0 115px}
+.intro-grid,.glass-band,.about-grid{grid-template-columns:1fr;gap:35px}
+.intro-image{min-height:300px}
+.intro-image img{height:300px}
+.image-caption{right:0}
+.service-head{display:block}
+.service-grid{grid-template-columns:repeat(2,1fr)}
+.gallery{grid-template-columns:repeat(2,1fr)}
+.contact-panel{padding:35px;display:block}
+.contact-panel .actions{margin-top:20px}
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  font-family: Tahoma, Arial, sans-serif;
-  color: #19344d;
-  background: #fff;
-  line-height: 2;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-.wrap {
-  width: 92%;
-  max-width: 1150px;
-  margin: auto;
-}
-
-section {
-  padding: 65px 0;
-}
-
-.heading {
-  text-align: center;
-  margin-bottom: 35px;
-}
-
-.heading h2 {
-  color: #1264ad;
-  font-size: 28px;
-  margin-bottom: 10px;
-}
-
-.heading p {
-  color: #65798b;
-}
-
-header {
-  background: #fff;
-  border-bottom: 1px solid #e0eaf2;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
-
-.nav {
-  min-height: 75px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
-  padding: 10px 0;
-}
-
-.logo {
-  font-size: 21px;
-  font-weight: bold;
-  color: #1264ad;
-}
-
-nav {
-  display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #1685d8;
-}
-
-.btn {
-  display: inline-block;
-  background: #1264ad;
-  color: white;
-  padding: 12px 23px;
-  border-radius: 12px;
-  font-weight: bold;
-  margin: 5px;
-  transition: .2s;
-}
-
-.btn:hover {
-  background: #084b83;
-}
-
-.btn.light {
-  background: white;
-  color: #1264ad;
-}
-
-/* صفحه اصلی */
-
-.hero {
-  background: linear-gradient(120deg,#eaf5ff,#cfe7fa);
-  padding: 65px 0;
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 35px;
-}
-
-.hero strong {
-  color: #1264ad;
-  font-size: 18px;
-}
-
-.hero h1 {
-  font-size: clamp(28px,4vw,43px);
-  line-height: 1.7;
-  color: #104b7e;
-  margin: 18px 0;
-}
-
-.hero p {
-  color: #526b80;
-  font-size: 17px;
-  line-height: 2.2;
-}
-
-.hero img {
-  width: 100%;
-  height: 370px;
-  object-fit: cover;
-  border-radius: 25px;
-  box-shadow: 0 15px 35px #174c7625;
-}
-
-/* معرفی شیشه سکوریت */
-
-.glass-info {
-  background: #f3f8ff;
-}
-
-.glass-info-container {
-  max-width: 1150px;
-  margin: auto;
-  padding: 0 18px;
-}
-
-.glass-info-heading {
-  text-align: center;
-  margin-bottom: 35px;
-}
-
-.glass-label {
-  display: inline-block;
-  color: #0878d1;
-  background: #e2f1ff;
-  padding: 7px 17px;
-  border-radius: 30px;
-  font-size: 14px;
-}
-
-.glass-info-heading h2 {
-  font-size: 29px;
-  color: #123b68;
-  margin: 15px 0;
-}
-
-.glass-info-heading p {
-  color: #63758b;
-  line-height: 2.2;
-}
-
-.glass-info-card {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: 25px;
-  background: #fff;
-  padding: 30px;
-  border-radius: 20px;
-  box-shadow: 0 8px 30px rgba(20,70,120,.07);
-}
-
-.glass-info-text h3,
-.glass-info-highlight h3 {
-  color: #126fc1;
-  font-size: 21px;
-  margin: 5px 0 12px;
-}
-
-.glass-info-text p,
-.glass-info-highlight p {
-  color: #53677e;
-  line-height: 2.3;
-  font-size: 15px;
-}
-
-.glass-use-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  padding-right: 22px;
-  color: #344b63;
-  line-height: 2;
-}
-
-.glass-info-highlight {
-  background: #edf6ff;
-  border: 1px solid #d5eaff;
-  border-radius: 16px;
-  padding: 25px;
-}
-
-.glass-icon {
-  font-size: 45px;
-  color: #1684dc;
-}
-
-.glass-feature {
-  padding: 10px 0;
-  color: #31516f;
-  border-top: 1px solid #d8e8f7;
-  font-size: 14px;
-}
-
-.glass-feature span {
-  color: #087bcf;
-  font-weight: bold;
-  margin-left: 7px;
-}
-
-.glass-warning {
-  margin-top: 22px;
-  padding: 18px 22px;
-  background: #fff;
-  border-right: 4px solid #1684dc;
-  border-radius: 10px;
-  color: #53677e;
-  line-height: 2.2;
-  font-size: 14px;
-}
-
-/* خدمات */
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 18px;
-}
-
-.card {
-  background: white;
-  border: 1px solid #e0eaf2;
-  border-radius: 16px;
-  padding: 23px;
-  box-shadow: 0 5px 20px #163c5b0b;
-  transition: .2s;
-}
-
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 25px #163c5b18;
-}
-
-.card h3 {
-  color: #1264ad;
-  margin-top: 5px;
-}
-
-.card p {
-  color: #65798b;
-  font-size: 14px;
-}
-
-.icon {
-  font-size: 30px;
-  color: #1685d8;
-}
-
-/* درباره ما */
-
-.soft {
-  background: #f3f9ff;
-}
-
-.about {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 30px;
-  align-items: center;
-}
-
-.about img {
-  width: 100%;
-  height: 330px;
-  object-fit: cover;
-  border-radius: 18px;
-}
-
-.about h2 {
-  color: #1264ad;
-}
-
-.about p {
-  color: #526b80;
-  line-height: 2.3;
-}
-
-/* نمونه کارها */
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 16px;
-}
-
-.gallery figure {
-  margin: 0;
-  border: 1px solid #e0eaf2;
-  border-radius: 14px;
-  overflow: hidden;
-  background: white;
-}
-
-.gallery img {
-  width: 100%;
-  height: 230px;
-  object-fit: cover;
-  display: block;
-}
-
-.gallery figcaption {
-  padding: 12px;
-  font-weight: bold;
-  color: #1264ad;
-  text-align: center;
-}
-
-/* محدوده خدمات */
-
-.areas {
-  text-align: center;
-}
-
-.areas p {
-  color: #65798b;
-}
-
-.areas span {
-  display: inline-block;
-  background: #eaf5ff;
-  color: #1264ad;
-  padding: 9px 20px;
-  border-radius: 30px;
-  margin: 6px;
-}
-
-/* تماس */
-
-.contact {
-  background: linear-gradient(120deg,#0b477f,#1685d8);
-  color: white;
-  padding: 40px 25px;
-  border-radius: 20px;
-  text-align: center;
-}
-
-.contact h2 {
-  color: white;
-}
-
-.contact p {
-  color: #e3f2ff;
-}
-
-/* پایین سایت */
-
-footer {
-  background: #102d47;
-  color: #dceaf5;
-  padding: 28px;
-  text-align: center;
-  font-size: 13px;
-}
-
-.mobile-call {
-  position: fixed;
-  bottom: 15px;
-  left: 15px;
-  background: #1264ad;
-  color: white;
-  padding: 13px 20px;
-  border-radius: 35px;
-  z-index: 200;
-  box-shadow: 0 5px 20px #0003;
-  font-weight: bold;
-}
-
-/* نمایش در موبایل */
-
-@media(max-width:750px) {
-
-  .hero-grid,
-  .about,
-  .glass-info-card {
-    grid-template-columns: 1fr;
-  }
-
-  .hero {
-    padding: 45px 0;
-  }
-
-  .hero img {
-    height: 270px;
-  }
-
-  .grid,
-  .gallery {
-    grid-template-columns: repeat(2,1fr);
-  }
-
-  nav {
-    width: 100%;
-    justify-content: center;
-    gap: 12px;
-    padding-bottom: 10px;
-  }
-
-  .nav {
-    justify-content: center;
-    text-align: center;
-  }
-
-  .glass-use-list {
-    grid-template-columns: 1fr;
-  }
-
-  .glass-info-heading h2 {
-    font-size: 23px;
-  }
-}
-
-@media(max-width:430px) {
-
-  .grid,
-  .gallery {
-    grid-template-columns: 1fr;
-  }
-
-  .gallery img {
-    height: 240px;
-  }
-
-  .hero h1 {
-    font-size: 28px;
-  }
-
-  .glass-info-card {
-    padding: 18px;
-  }
-
-  .heading h2 {
-    font-size: 23px;
-  }
+@media(max-width:480px){
+.section{padding:65px 0}
+.hero{min-height:570px}
+.hero-inner{padding:70px 0 110px}
+.hero h1{font-size:35px}
+.hero p{font-size:13px}
+.hero-note{font-size:8px}
+.service-grid,.gallery{grid-template-columns:1fr}
+.service{min-height:unset}
+.work img{height:245px}
+.uses{grid-template-columns:1fr}
+.contact-panel{padding:28px 22px}
+.contact-panel h2{font-size:22px}
+.mobile-call{display:block;position:fixed;z-index:30;bottom:15px;left:15px;background:#a8cfe4;color:#102235;padding:10px 19px;font-weight:bold;font-size:12px;box-shadow:0 5px 22px #0004}
 }
 </style>
-
 <script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"LocalBusiness",
-  "name":"شیشه سکوریت مدرن - عباس خیرآبادی",
-  "url":"https://abbas70a.github.io/Shishe_modern/",
-  "telephone":"+989030043483",
-  "areaServed":["پاکدشت","ورامین","تهران"],
-  "description":"خدمات شیشه سکوریت، لمینت، شیشه خم، شیشه ساختمانی، درب و پارتیشن شیشه‌ای و UPVC"
-}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"شیشه سکوریت مدرن - عباس خیرآبادی","url":"https://abbas70a.github.io/Shishe_modern/","telephone":"+989030043483","areaServed":["پاکدشت","ورامین","تهران"],"description":"طراحی و اجرای شیشه سکوریت، لمینت، شیشه خم، نمای شیشه‌ای، درب و پارتیشن شیشه‌ای و خدمات UPVC"}
 </script>
-
 </head>
-
 <body>
-
-<!-- سربرگ سایت -->
-
-<header>
-  <div class="wrap nav">
-
-    <a class="logo" href="#home">
-      شیشه سکوریت مدرن
-    </a>
-
-    <nav>
-      <a href="#home">خانه</a>
-      <a href="#services">خدمات</a>
-      <a href="#about">درباره ما</a>
-      <a href="#portfolio">نمونه‌کارها</a>
-      <a href="#areas">محدوده خدمات</a>
-      <a href="#contact">تماس</a>
-    </nav>
-
-  </div>
-</header>
-
+<header><div class="wrap nav">
+<a class="logo" href="#home">شیشه سکوریت مدرن<span>MODERN GLASS · ARCHITECTURAL SOLUTIONS</span></a>
+<nav><a href="#home">خانه</a><a href="#about">درباره ما</a><a href="#services">خدمات</a><a href="#glass">شیشه سکوریت</a><a href="#portfolio">پروژه‌ها</a><a href="#contact">تماس</a></nav>
+<a class="nav-cta" href="tel:09030043483">درخواست مشاوره</a>
+</div></header>
 <main>
-
-<!-- صفحه اول سایت -->
-
-<section class="hero" id="home">
-
-  <div class="wrap hero-grid">
-
-    <div>
-
-      <strong>عباس خیرآبادی | اجرای تخصصی شیشه</strong>
-
-      <h1>
-        شفافیت در اجرا، دقت در جزئیات
-      </h1>
-
-      <p>
-        ارائه خدمات تخصصی شیشه سکوریت، لمینت، شیشه خم،
-        درب و پارتیشن شیشه‌ای، شیشه ساختمانی،
-        تعمیر و رگلاژ سکوریت و خدمات درب و پنجره UPVC.
-      </p>
-
-      <a class="btn" href="tel:09030043483">
-        تماس مستقیم
-      </a>
-
-      <a class="btn light" href="https://wa.me/989030043483">
-        واتساپ
-      </a>
-
-    </div>
-
-    <img src="project2.jpg"
-         alt="اجرای درب شیشه‌ای فروشگاهی"
-         fetchpriority="high">
-
-  </div>
-
-</section>
-
-<!-- شیشه سکوریت چیست -->
-
-<section class="glass-info" id="glass-info">
-
-  <div class="glass-info-container">
-
-    <div class="glass-info-heading">
-
-      <span class="glass-label">
-        آشنایی با شیشه ساختمانی
-      </span>
-
-      <h2>
-        شیشه سکوریت چیست و چه کاربردی دارد؟
-      </h2>
-
-      <p>
-        شیشه سکوریت یکی از پرکاربردترین انواع شیشه ایمنی
-        در ساختمان‌سازی، معماری و طراحی دکوراسیون مدرن است.
-      </p>
-
-    </div>
-
-    <div class="glass-info-card">
-
-      <div class="glass-info-text">
-
-        <h3>شیشه سکوریت چیست؟</h3>
-
-        <p>
-          شیشه سکوریت نوعی شیشه ایمنی است که طی یک فرآیند
-          حرارتی کنترل‌شده تولید می‌شود. در این فرآیند،
-          مقاومت شیشه در برابر ضربه و تغییرات دمایی نسبت
-          به شیشه معمولی افزایش پیدا می‌کند.
-          در صورت شکستن نیز به قطعات کوچک‌تری تبدیل می‌شود
-          که معمولاً خطر آسیب‌دیدگی کمتری دارند.
-        </p>
-
-        <h3>کاربردهای شیشه سکوریت</h3>
-
-        <ul class="glass-use-list">
-          <li>درب شیشه‌ای مغازه و فروشگاه</li>
-          <li>نمای شیشه‌ای ساختمان</li>
-          <li>پارتیشن و جداکننده شیشه‌ای</li>
-          <li>کابین دوش و حمام</li>
-          <li>نرده و جان‌پناه شیشه‌ای</li>
-          <li>ویترین و دکوراسیون داخلی</li>
-          <li>درب‌های لولایی و کشویی</li>
-          <li>میز و تجهیزات شیشه‌ای</li>
-        </ul>
-
-      </div>
-
-      <div class="glass-info-highlight">
-
-        <div class="glass-icon">◇</div>
-
-        <h3>چرا شیشه سکوریت؟</h3>
-
-        <p>
-          مقاومت بیشتر، ظاهر زیبا، شفافیت مناسب و ایمنی بهتر
-          هنگام شکستن، از ویژگی‌های مهم این نوع شیشه هستند.
-          انتخاب نوع شیشه باید بر اساس محل نصب و شرایط پروژه انجام شود.
-        </p>
-
-        <div class="glass-feature">
-          <span>✓</span>
-          مقاومت بالاتر نسبت به شیشه معمولی
-        </div>
-
-        <div class="glass-feature">
-          <span>✓</span>
-          مناسب برای فضاهای مدرن
-        </div>
-
-        <div class="glass-feature">
-          <span>✓</span>
-          تنوع در ابعاد و کاربرد
-        </div>
-
-      </div>
-
-    </div>
-
-    <div class="glass-warning">
-      <strong>نکته فنی مهم:</strong>
-      برش، سوراخ‌کاری و ایجاد جای اتصالات باید پیش از
-      انجام عملیات سکوریت انجام شود؛ زیرا شیشه سکوریت
-      پس از تولید قابل برش یا سوراخ‌کاری نیست.
-    </div>
-
-  </div>
-
-</section>
-
-<!-- خدمات -->
-
-<section id="services">
-
-  <div class="wrap">
-
-    <div class="heading">
-
-      <h2>خدمات شیشه سکوریت مدرن</h2>
-
-      <p>
-        ارائه خدمات تخصصی شیشه و اجرای پروژه‌های ساختمانی
-        و تجاری با توجه به نیاز هر پروژه
-      </p>
-
-    </div>
-
-    <div class="grid">
-
-      <article class="card">
-        <div class="icon">▧</div>
-        <h3>شیشه سکوریت</h3>
-        <p>
-          مشاوره، اندازه‌گیری، سفارش و اجرای انواع شیشه سکوریت
-          برای فروشگاه‌ها، ساختمان‌ها و فضاهای داخلی.
-        </p>
-      </article>
-
-      <article class="card">
-        <div class="icon">◇</div>
-        <h3>شیشه لمینت</h3>
-        <p>
-          ارائه و اجرای شیشه لمینت در پروژه‌های ساختمانی،
-          نما و کاربردهای نیازمند ایمنی بیشتر.
-        </p>
-      </article>
-
-      <article class="card">
-        <div class="icon">⌒</div>
-        <h3>شیشه خم</h3>
-        <p>
-          اجرای شیشه خم برای پروژه‌های معماری،
-          دکوراسیون داخلی و طرح‌های خاص.
-        </p>
-      </article>
-
-      <article class="card">
-        <div class="icon">▤</div>
-        <h3>درب و پارتیشن شیشه‌ای</h3>
-        <p>
-          طراحی و اجرای درب‌های شیشه‌ای و پارتیشن‌های
-          اداری، تجاری و ساختمانی.
-        </p>
-      </article>
-
-      <article class="card">
-        <div class="icon">⚙</div>
-        <h3>تعمیر و رگلاژ سکوریت</h3>
-        <p>
-          تعمیر، تنظیم و رگلاژ درب‌های سکوریت در محل
-          با بررسی یراق‌آلات و وضعیت درب.
-        </p>
-      </article>
-
-      <article class="card">
-        <div class="icon">⌂</div>
-        <h3>درب و پنجره UPVC</h3>
-        <p>
-          مشاوره و اجرای درب و پنجره UPVC
-          متناسب با ابعاد و نیاز ساختمان.
-        </p>
-      </article>
-
-      <article class="card">
-        <div class="icon">▦</div>
-        <h3>شیشه ساختمانی</h3>
-        <p>
-          ارائه خدمات شیشه برای نما، ورودی‌ها،
-          پنجره‌ها و فضاهای داخلی ساختمان.
-        </p>
-      </article>
-
-      <article class="card">
-        <div class="icon">⬡</div>
-        <h3>شیشه ضدگلوله</h3>
-        <p>
-          بررسی و سفارش شیشه‌های امنیتی بر اساس
-          مشخصات فنی و نیاز پروژه.
-        </p>
-      </article>
-
-      <article class="card">
-        <div class="icon">✧</div>
-        <h3>درب اتوماتیک و دکوراتیو</h3>
-        <p>
-          ارائه راهکارهای شیشه‌ای برای ورودی‌های
-          ساختمانی و تجاری.
-        </p>
-      </article>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- درباره ما -->
-
-<section class="soft" id="about">
-
-  <div class="wrap about">
-
-    <img src="project3.jpg"
-         alt="اجرای پارتیشن شیشه‌ای"
-         loading="lazy">
-
-    <div>
-
-      <h2>درباره شیشه سکوریت مدرن</h2>
-
-      <p>
-        شیشه سکوریت مدرن به مدیریت عباس خیرآبادی،
-        در زمینه خدمات تخصصی شیشه سکوریت، لمینت،
-        شیشه خم، شیشه ساختمانی، درب و پارتیشن شیشه‌ای
-        و خدمات UPVC فعالیت می‌کند.
-      </p>
-
-      <p>
-        در اجرای پروژه‌های شیشه‌ای، اندازه‌گیری دقیق،
-        انتخاب شیشه متناسب با کاربرد، بررسی یراق‌آلات
-        و توجه به جزئیات نصب اهمیت زیادی دارد.
-      </p>
-
-      <p>
-        هدف ما ارائه راهکار مناسب، اجرای اصولی و
-        پاسخ‌گویی به نیاز مشتریان در پروژه‌های
-        ساختمانی و تجاری است.
-      </p>
-
-      <a class="btn" href="tel:09030043483">
-        ارتباط با ما
-      </a>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- نمونه کارها -->
-
-<section id="portfolio">
-
-  <div class="wrap">
-
-    <div class="heading">
-
-      <h2>نمونه‌کارهای شیشه سکوریت مدرن</h2>
-
-      <p>
-        بخشی از نمونه پروژه‌های شیشه‌ای
-      </p>
-
-    </div>
-
-    <div class="gallery">
-
-      <figure>
-        <img src="project1.jpg" alt="دوش شیشه‌ای حمام" loading="lazy">
-        <figcaption>دوش شیشه‌ای حمام</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project2.jpg" alt="درب شیشه‌ای فروشگاهی" loading="lazy">
-        <figcaption>درب شیشه‌ای فروشگاهی</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project3.jpg" alt="پارتیشن شیشه‌ای" loading="lazy">
-        <figcaption>پارتیشن شیشه‌ای</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project4.jpg" alt="اجرای دوش شیشه‌ای" loading="lazy">
-        <figcaption>اجرای دوش شیشه‌ای</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project5.jpg" alt="درب ورودی شیشه‌ای" loading="lazy">
-        <figcaption>درب ورودی شیشه‌ای</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project6.jpg" alt="پارتیشن اداری" loading="lazy">
-        <figcaption>پارتیشن اداری</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project7.jpg" alt="درب شیشه‌ای اتوماتیک" loading="lazy">
-        <figcaption>درب شیشه‌ای اتوماتیک</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project8.jpg" alt="شیشه دکوراتیو" loading="lazy">
-        <figcaption>شیشه دکوراتیو</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project9.jpg" alt="درب و پنجره شیشه‌ای" loading="lazy">
-        <figcaption>درب و پنجره شیشه‌ای</figcaption>
-      </figure>
-
-      <figure>
-        <img src="project10.jpg" alt="درب شیشه‌ای ساختمان" loading="lazy">
-        <figcaption>درب شیشه‌ای ساختمان</figcaption>
-      </figure>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- محدوده خدمات -->
-
-<section class="soft" id="areas">
-
-  <div class="wrap areas">
-
-    <h2 style="color:#1264ad">
-      محدوده ارائه خدمات
-    </h2>
-
-    <p>
-      ارائه خدمات شیشه و UPVC در مناطق زیر
-      با هماهنگی و بررسی پروژه
-    </p>
-
-    <span>پاکدشت</span>
-    <span>ورامین</span>
-    <span>تهران</span>
-
-  </div>
-
-</section>
-
-<!-- تماس با ما -->
-
-<section id="contact">
-
-  <div class="wrap">
-
-    <div class="contact">
-
-      <h2>
-        برای مشاوره و استعلام قیمت تماس بگیرید
-      </h2>
-
-      <p>
-        برای بررسی پروژه، هماهنگی اندازه‌گیری
-        و دریافت اطلاعات بیشتر با ما در ارتباط باشید.
-      </p>
-
-      <a class="btn light" href="tel:09030043483">
-        09030043483
-      </a>
-
-      <a class="btn light" href="https://wa.me/989030043483">
-        ارسال پیام در واتساپ
-      </a>
-
-    </div>
-
-  </div>
-
-</section>
-
+<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+<div class="eyebrow">عباس خیرآبادی · طراحی و اجرای تخصصی شیشه</div>
+<h1>معماریِ شفاف،<br><span>اجرای ماندگار.</span></h1>
+<p>راهکارهای تخصصی شیشه برای فضاهای مدرن؛ از نمای شیشه‌ای و سکوریت تا لمینت، پارتیشن، درب‌های شیشه‌ای و خدمات UPVC. با تمرکز بر جزئیات، تناسب و اجرای دقیق.</p>
+<div class="actions"><a class="btn" href="tel:09030043483">تماس برای مشاوره</a><a class="btn btn-outline" href="#portfolio">مشاهده پروژه‌ها</a></div>
+</div></div><div class="hero-note">GLASS · DETAIL · ARCHITECTURE</div></section>
+
+<section class="section" id="about"><div class="wrap intro-grid">
+<div class="intro-copy"><div class="kicker">ABOUT MODERN GLASS</div><h2 class="section-title">فراتر از یک اجرای ساده؛<br>نگاهی دقیق به جزئیات</h2>
+<p>شیشه سکوریت مدرن به مدیریت عباس خیرآبادی، در زمینه طراحی، تأمین و اجرای انواع شیشه‌های ساختمانی و معماری فعالیت می‌کند. در هر پروژه، انتخاب متریال مناسب، اندازه‌گیری اصولی، کیفیت یراق‌آلات و ظرافت نصب اهمیت دارد.</p>
+<p>هدف ما ارائه راهکار متناسب با نیاز پروژه و اجرای تمیز و دقیق در فضاهای مسکونی، تجاری و اداری است.</p>
+<div class="stats"><div class="stat"><strong>سکوریت</strong><span>تخصص اصلی</span></div><div class="stat"><strong>ساختمانی</strong><span>مسکونی و تجاری</span></div><div class="stat"><strong>پاکدشت · تهران</strong><span>محدوده فعالیت</span></div></div>
+</div><div class="intro-image"><img src="project3.jpg" alt="اجرای شیشه و پارتیشن مدرن" loading="lazy"><div class="image-caption">جزئیات دقیق، نتیجه حرفه‌ای</div></div>
+</div></section>
+
+<section class="section section-dark" id="services"><div class="wrap">
+<div class="service-head"><div><div class="kicker">WHAT WE DO</div><h2 class="section-title">خدمات تخصصی ما</h2></div><p class="section-lead">از انتخاب شیشه تا نصب و تنظیم نهایی، خدمات متناسب با مشخصات هر پروژه ارائه می‌شود.</p></div>
+<div class="service-grid">
+<article class="service"><div class="service-no">01 / GLASS</div><h3>شیشه سکوریت</h3><p>تأمین و اجرای شیشه سکوریت برای ورودی، ویترین، نما و فضاهای داخلی.</p></article>
+<article class="service"><div class="service-no">02 / LAMINATED</div><h3>شیشه لمینت</h3><p>اجرای شیشه لمینت برای کاربردهای معماری و پروژه‌های نیازمند ایمنی بیشتر.</p></article>
+<article class="service"><div class="service-no">03 / CURVED</div><h3>شیشه خم</h3><p>راهکارهای شیشه خم برای طرح‌های خاص معماری و دکوراسیون.</p></article>
+<article class="service"><div class="service-no">04 / PARTITION</div><h3>درب و پارتیشن شیشه‌ای</h3><p>طراحی و اجرای جداکننده‌ها و درب‌های شیشه‌ای اداری و تجاری.</p></article>
+<article class="service"><div class="service-no">05 / SERVICE</div><h3>تعمیر و رگلاژ سکوریت</h3><p>بررسی، تعمیر و تنظیم درب‌های سکوریت و یراق‌آلات در محل.</p></article>
+<article class="service"><div class="service-no">06 / UPVC</div><h3>درب و پنجره UPVC</h3><p>مشاوره و اجرای درب و پنجره متناسب با ابعاد و نیاز ساختمان.</p></article>
+<article class="service"><div class="service-no">07 / BUILDING</div><h3>شیشه ساختمانی</h3><p>خدمات شیشه برای نما، پنجره، ورودی و فضاهای داخلی ساختمان.</p></article>
+<article class="service"><div class="service-no">08 / SECURITY</div><h3>شیشه ضدگلوله</h3><p>بررسی و سفارش شیشه‌های امنیتی بر اساس مشخصات فنی پروژه.</p></article>
+<article class="service"><div class="service-no">09 / AUTOMATIC</div><h3>درب اتوماتیک</h3><p>راهکارهای ورودی شیشه‌ای برای فضاهای تجاری و ساختمانی.</p></article>
+</div></div></section>
+
+<section class="section section-soft" id="glass"><div class="wrap glass-band">
+<div><div class="kicker">MATERIAL & PERFORMANCE</div><h2 class="section-title">شیشه سکوریت؛<br>زیبایی در کنار ایمنی</h2><p>شیشه سکوریت با فرآیند حرارتی کنترل‌شده تولید می‌شود و در مقایسه با شیشه معمولی مقاومت بیشتری در برابر ضربه و تغییرات دما دارد. این شیشه در صورت شکست، معمولاً به قطعات کوچک‌تری تبدیل می‌شود.</p><p>انتخاب ضخامت، نوع شیشه و اتصالات باید با توجه به ابعاد، محل نصب و شرایط فنی پروژه انجام شود.</p></div>
+<div><h3>کاربردهای شیشه سکوریت</h3><div class="uses"><div>نمای شیشه‌ای ساختمان</div><div>درب ورودی فروشگاه</div><div>پارتیشن اداری</div><div>کابین دوش حمام</div><div>ویترین و دکوراسیون</div><div>نرده و جان‌پناه</div><div>درب لولایی و کشویی</div><div>فضاهای تجاری و مسکونی</div></div><div class="note">نکته فنی: برش، سوراخ‌کاری و ایجاد جای اتصالات باید پیش از سکوریت‌کردن انجام شود؛ شیشه سکوریت‌شده قابل برش یا سوراخ‌کاری مجدد نیست.</div></div>
+</div></section>
+
+<section class="section" id="portfolio"><div class="wrap"><div class="gallery-head"><div class="kicker">SELECTED WORKS</div><h2 class="section-title">نگاهی به نمونه‌کارها</h2><p class="section-lead" style="margin:0 auto">تصاویری از پروژه‌ها و اجراهای شیشه‌ای</p></div>
+<div class="gallery">
+<figure class="work"><img src="project1.jpg" alt="دوش شیشه‌ای حمام" loading="lazy"><figcaption>دوش شیشه‌ای حمام</figcaption></figure>
+<figure class="work"><img src="project2.jpg" alt="درب شیشه‌ای فروشگاهی" loading="lazy"><figcaption>درب شیشه‌ای فروشگاهی</figcaption></figure>
+<figure class="work"><img src="project3.jpg" alt="پارتیشن شیشه‌ای" loading="lazy"><figcaption>پارتیشن شیشه‌ای</figcaption></figure>
+<figure class="work"><img src="project4.jpg" alt="اجرای شیشه ساختمانی" loading="lazy"><figcaption>اجرای شیشه ساختمانی</figcaption></figure>
+<figure class="work"><img src="project5.jpg" alt="درب ورودی شیشه‌ای" loading="lazy"><figcaption>درب ورودی شیشه‌ای</figcaption></figure>
+<figure class="work"><img src="project6.jpg" alt="پارتیشن اداری" loading="lazy"><figcaption>پارتیشن اداری</figcaption></figure>
+<figure class="work"><img src="project7.jpg" alt="درب شیشه‌ای اتوماتیک" loading="lazy"><figcaption>درب شیشه‌ای اتوماتیک</figcaption></figure>
+<figure class="work"><img src="project8.jpg" alt="شیشه دکوراتیو" loading="lazy"><figcaption>شیشه دکوراتیو</figcaption></figure>
+<figure class="work"><img src="project9.jpg" alt="درب و پنجره شیشه‌ای" loading="lazy"><figcaption>درب و پنجره شیشه‌ای</figcaption></figure>
+<figure class="work"><img src="project10.jpg" alt="اجرای شیشه ساختمان" loading="lazy"><figcaption>اجرای شیشه ساختمان</figcaption></figure>
+</div></div></section>
+
+<section class="section section-soft"><div class="wrap about-grid"><img src="project3.jpg" alt="جزئیات اجرای شیشه" loading="lazy"><div class="about-copy"><div class="kicker">SERVICE AREA</div><h2 class="section-title">همراه پروژه‌های شما در منطقه</h2><p>برای مشاوره، بررسی ابعاد، هماهنگی بازدید و اجرای پروژه‌های شیشه‌ای و UPVC در مناطق زیر با ما در ارتباط باشید.</p><div class="area-row"><span>پاکدشت</span><span>ورامین</span><span>تهران</span></div></div></div></section>
+
+<section class="section" id="contact"><div class="wrap"><div class="contact-panel"><div><div class="kicker">LET'S DISCUSS YOUR PROJECT</div><h2>پروژه بعدی شما، از یک گفت‌وگو شروع می‌شود.</h2><p>برای مشاوره و استعلام قیمت با ما تماس بگیرید.</p></div><div class="actions"><a class="btn" href="tel:09030043483">09030043483</a><a class="btn btn-outline" href="https://wa.me/989030043483">پیام در واتساپ</a></div></div></div></section>
 </main>
-
-<!-- پایین سایت -->
-
-<footer>
-
-  شیشه سکوریت مدرن | به مدیریت عباس خیرآبادی
-
-  <br>
-
-  خدمات شیشه سکوریت، لمینت، شیشه ساختمانی و UPVC
-
-  <br>
-
-  پاکدشت | ورامین | تهران
-
-</footer>
-
-<a class="mobile-call" href="tel:09030043483">
-  ☎ تماس مستقیم
-</a>
-
+<footer><div class="wrap footer-inner"><span>شیشه سکوریت مدرن | مدیریت عباس خیرآبادی</span><span>پاکدشت · ورامین · تهران</span><span>تمام حقوق محفوظ است.</span></div></footer>
+<a class="mobile-call" href="tel:09030043483">تماس مستقیم</a>
 </body>
 </html>
